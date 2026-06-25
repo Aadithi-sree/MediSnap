@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+logs/
+*.log
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/venv/
+gcloud_key.json

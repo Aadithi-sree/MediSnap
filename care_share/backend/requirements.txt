@@ -1,0 +1,14 @@
+flask==3.1.0
+flask-cors==5.0.1
+flask-sqlalchemy==3.1.1
+flask-migrate==4.1.0
+psycopg2-binary==2.9.10
+sqlalchemy==2.0.36
+pyjwt==2.10.1
+bcrypt==4.2.1
+google-generativeai==0.8.4
+python-dotenv==1.1.0
+gunicorn==23.0.0
+weasyprint==63.1
+fpdf2==2.8.2
+requests==2.32.3
